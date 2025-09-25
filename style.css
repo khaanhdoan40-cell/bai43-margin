@@ -1,0 +1,22 @@
+body {
+  background-color: #ddd;
+}
+/* chọn thẻ con h1 là con của class container */
+.container h1 {
+  font-size: 40px;
+}
+/* chọn thẻ con p alf con của class container */
+.container p {
+  font-size: 24px;
+  /* Độ rộng giữa các dòng */
+  line-height: 1.4;
+}
+.container {
+  margin: 0 auto;
+  width: 700px;
+  background-color: yellow;
+  text-align: center;
+}
+.container img {
+  max-width: 600px;
+}
